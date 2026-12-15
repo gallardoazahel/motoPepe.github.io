@@ -1,0 +1,17 @@
+MOTOPEPE - WEB CON CARRITO Y CONFIRMACIÓN
+
+Incluye index.html, styles.css y script.js.
+
+PRUEBA:
+1. Extrae el ZIP.
+2. Abre index.html en tu navegador.
+3. Pulsa COMPRAR en una moto.
+4. En el carrito, pulsa CONTINUAR CON LA COMPRA. Verás la pestaña de confirmación con el modelo y el precio.
+
+ANTES DE SUBIR:
+- En script.js cambia WHATSAPP_NUMBER='5210000000000' por el número real de WhatsApp de la tienda (código de país y número, sin + ni espacios).
+- Cambia fotos, nombres, precios, dirección y textos de muestra por los datos reales.
+- Sube index.html, styles.css y script.js a la carpeta pública de tu hosting.
+
+IMPORTANTE:
+La pestaña confirma que la solicitud se preparó; NO confirma un pago ni una venta real. WhatsApp permite que la tienda confirme inventario, pago y entrega. Para cobrar en línea de verdad se necesita backend y una pasarela de pago. Los precios e imágenes incluidos son demostrativos.
